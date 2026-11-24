@@ -32,7 +32,9 @@ bun run --cwd apps/web dev --hostname 127.0.0.1 --port 4173
 
 Open [localhost:4173](http://127.0.0.1:4173). Next serves `/api` from the route handlers in `apps/web/app/api`. Team links such as `/team/NJD` open a poster directly; legacy `#team/NJD` links still work.
 
-The season poster uses committed snapshots. History queries additionally need a serving database; start the API with `bun run data:serve --history /absolute/path/to/nhl-serve.sqlite` to enable `/api/history`. The build’s `history:fetch` task downloads and verifies the artifact referenced by `data/history/serving.json` when that pointer exists. A missing pointer is allowed, but history data is then unavailable unless supplied separately.
+The season poster uses committed snapshots. History queries additionally need a serving database. In web development, `/api/history` automatically uses an existing `data/history/nhl-serve.sqlite` when no deployment copy is staged. Build it from an imported history database with `bun run data:build:serving`. To use a different file, set `HISTORY_DB=/absolute/path/to/nhl-serve.sqlite` when starting the web app. The standalone API enables history with `bun run data:serve --history /absolute/path/to/nhl-serve.sqlite`; that flag does not configure the web app’s separate route handler.
+
+The build’s `history:fetch` task downloads and verifies the artifact referenced by `data/history/serving.json` when that pointer exists. Production uses that staged file or an explicit `HISTORY_DB`, never the development fallback. A missing pointer is allowed, but history data is then unavailable unless supplied separately. Restart the web server after changing the history file configuration.
 
 ```sh
 bun run build       # Build the workspaces; web output is apps/web/.next

@@ -6,6 +6,7 @@ These files are generated NHL results, loaded with the graph pages. They are sma
 - Source coverage: 218 regular-season/playoff partitions, 1917–18 through 2026–27; 2,585,028 credited player appearances.
 - Serving snapshot: `e10c93faedc3`; latest recorded game: 16 November 2026.
 - Exported 20 November 2026 using the existing visualization table builders.
+- `ego-8448208.json`: Jaromír Jágr and all 518 shared-game NHL teammates under the default filter, with 15,308 links among the 519 players. Exported 21 November 2026 from the same serving snapshot; the network bench selects this dataset on opening.
 - `chain-8478402-8471675.json`: Connor McDavid to Sidney Crosby, up to ten shortest teammate chains under the default history filter.
 - `pair-8478402-8477934.json`: Connor McDavid and Leon Draisaitl's shared games.
 - `finals-8478402-1980-2026.json`: Finals reached by McDavid's teammates, including before or after they played with him; this is not McDavid's own Finals appearance history. It contains 46 Finals; there was no 2005 Final.
@@ -19,6 +20,7 @@ Run from the repository root. The first two commands use the existing local arch
 ```sh
 bun run data:build:history
 bun run data:build:serving
+node apps/api/scripts/history-viz-tables.ts --db data/history/nhl-serve.sqlite --out apps/web/src/viz/lab/data ego 8448208
 node apps/api/scripts/history-viz-tables.ts --db data/history/nhl-serve.sqlite --out apps/web/src/viz/lab/data chain 8478402 8471675
 node apps/api/scripts/history-viz-tables.ts --db data/history/nhl-serve.sqlite --out apps/web/src/viz/lab/data pair 8478402 8477934
 node apps/api/scripts/history-viz-tables.ts --db data/history/nhl-serve.sqlite --out apps/web/src/viz/lab/data finals 8478402 --from 1980 --to 2026

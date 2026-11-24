@@ -1,5 +1,6 @@
-import type { LabEntry } from "@nhl-reddit-stats/viz";
+import type { BenchData, LabEntry } from "@nhl-reddit-stats/viz";
 import { Option, Schema } from "effect";
+import { useMemo } from "react";
 import type { ReactNode } from "react";
 import { View } from "tamagui";
 
@@ -10,6 +11,7 @@ import {
   selectedData,
 } from "../../bench/bench-machine.ts";
 import { rendererLoaders } from "../../bench/renderer-loaders.ts";
+import { G6Graph } from "../../G6Graph.tsx";
 import { useVizTheme } from "../../theme.ts";
 
 const renderers = rendererLoaders;
@@ -19,6 +21,24 @@ const toPrettyJson = Schema.encodeSync(
 );
 
 const isSource = Schema.is(BenchSource);
+
+function NetworkPreview({ data }: { readonly data: BenchData }) {
+  const graph = useMemo(
+    () => ({
+      nodes: data.nodes.map((node) => ({
+        id: String(node.playerId),
+        data: { name: node.name },
+      })),
+      edges: data.links.map((link, index) => ({
+        id: `link-${index}`,
+        source: String(link.a),
+        target: String(link.b),
+      })),
+    }),
+    [data]
+  );
+  return <G6Graph data={graph} layout="force" height="drawer" />;
+}
 
 function BenchPage() {
   const theme = useVizTheme();
@@ -66,6 +86,7 @@ function BenchPage() {
               send({ type: "SelectSource", source: chosen });
           }}
         >
+          <option value="jagr">Jaromír Jágr and all NHL teammates</option>
           <option value="ego">ego sample</option>
           <option value="league">league sample</option>
           <option value="file" disabled={loaded === null}>
@@ -74,7 +95,7 @@ function BenchPage() {
         </select>
       </label>{" "}
       <label>
-        File{" "}
+        Optional file{" "}
         <input
           type="file"
           accept="application/json"
@@ -103,8 +124,29 @@ function BenchPage() {
         })}
         .
       </p>
+      {source === "jagr" ? (
+        <p>
+          Historical NHL snapshot: Jágr, every shared-game teammate, and their
+          connections. Loaded with the page.
+        </p>
+      ) : null}
       <p role="status">{note}</p>
-      <View ref={root} w="drawer" h="drawer" bg="background" />
+      {running ? (
+        <p>
+          The selected renderer lays out the graph, then measures 10 seconds of
+          motion.
+        </p>
+      ) : (
+        <p>
+          Interactive canvas preview. Drag to pan and scroll to zoom. Run
+          benchmarks the selected renderer.
+        </p>
+      )}
+      <View ref={root} w="100%" h="drawer" bg="background">
+        {!running && Option.isSome(selected) ? (
+          <NetworkPreview data={selected.value} />
+        ) : null}
+      </View>
       <p>
         Settle time is the renderer&apos;s own settle signal: the time until its
         mount() resolved.

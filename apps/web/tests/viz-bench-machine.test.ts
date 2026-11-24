@@ -11,6 +11,7 @@ import {
   BenchHost,
   benchMachine,
   pickFirstNote,
+  selectedData,
 } from "../src/viz/bench/bench-machine.ts";
 
 // The harness drives the renderer with animation frames. Each fake frame is five seconds later, so the ten-second script takes three.
@@ -244,7 +245,7 @@ test("the file source cannot be chosen before a file has loaded", async () => {
     Effect.gen(function* () {
       yield* send(actor, { type: "SelectSource", source: "file" });
       yield* settle;
-      assert.equal(actor.getSnapshot().context.source, "league");
+      assert.equal(actor.getSnapshot().context.source, "jagr");
     })
   );
 });
@@ -290,7 +291,7 @@ test("Run, file and selection events are ignored while a run is in flight", asyn
       const during = actor.getSnapshot();
       assert.ok(during.matches("running"));
       assert.equal(during.context.renderer, "fake");
-      assert.equal(during.context.source, "league");
+      assert.equal(during.context.source, "jagr");
       assert.equal(during.context.loaded, null);
       assert.equal(during.context.note, "Running fake");
       assert.equal(log.mounted, 1);
@@ -333,4 +334,28 @@ test("stopping the actor during a run destroys the renderer", async () => {
   );
   frames.ticking = true;
   assert.equal(log.destroyed, 1);
+});
+
+test("the bench starts with Jagr and every bundled teammate ready without a file", async () => {
+  await run(hostFor(fakeRenderer().renderer), (actor) =>
+    Effect.sync(() => {
+      const context = actor.getSnapshot().context;
+      assert.equal(context.source, "jagr");
+      assert.equal(context.loaded, null);
+      const data = Option.getOrThrow(selectedData(context));
+      const jagr = data.nodes.find((node) => node.playerId === 8448208);
+      assert.equal(jagr?.name, "Jaromir Jagr");
+      assert.ok(data.nodes.length > 500);
+      for (const node of data.nodes) {
+        if (node.playerId === 8448208) continue;
+        assert.ok(
+          data.links.some(
+            (link) =>
+              (link.a === 8448208 && link.b === node.playerId) ||
+              (link.b === 8448208 && link.a === node.playerId)
+          )
+        );
+      }
+    })
+  );
 });

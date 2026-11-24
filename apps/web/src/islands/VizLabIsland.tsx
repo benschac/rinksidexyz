@@ -63,7 +63,7 @@ const demos = [
     name: "network-bench",
     title: "Network renderer comparison",
     description:
-      "Choose a renderer and sample dataset, then press Run to compare graph rendering performance.",
+      "Explore Jágr’s NHL teammate network, then press Run to compare graph rendering performance.",
   },
 ];
 
@@ -93,8 +93,9 @@ function Lab({ name }: { name: string | undefined }) {
         <Text fontFamily="body" fontSize="body" color="muted">
           Chain, search and teammates query NHL history downloaded on 17
           November 2026. Shared games and Finals load a snapshot from that
-          download and accept an uploaded export for other players; the renderer
-          comparison uses synthetic samples.
+          download and accept an uploaded export for other players. These are
+          historical snapshots, not live updates. The renderer comparison opens
+          with Jágr’s teammate network and also offers synthetic samples.
         </Text>
       </View>
       <View

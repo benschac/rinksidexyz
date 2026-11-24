@@ -1,4 +1,4 @@
-import { VizTheme } from "@nhl-reddit-stats/viz/contracts";
+import { EgoTables, VizTheme } from "@nhl-reddit-stats/viz/contracts";
 import type { BenchData } from "@nhl-reddit-stats/viz/contracts";
 import { samples } from "@nhl-reddit-stats/viz/samples";
 import { createEffectLogic, setupEffect } from "@xstate/effect";
@@ -12,6 +12,7 @@ import {
   Schema,
 } from "effect";
 
+import jagrPreview from "../lab/data/ego-8448208.json" with { type: "json" };
 import {
   BenchResult,
   BenchRunError,
@@ -22,7 +23,7 @@ import {
 import type { RendererLoader } from "./renderer-loaders.ts";
 import { BenchDataSchema, benchDataFromTables } from "./stats.ts";
 
-export const BenchSource = Schema.Literals(["ego", "league", "file"]);
+export const BenchSource = Schema.Literals(["jagr", "ego", "league", "file"]);
 export type BenchSource = typeof BenchSource.Type;
 
 const BenchContext = Schema.Struct({
@@ -47,12 +48,18 @@ export class BenchHost extends Context.Service<
   }
 >()("glanceboard/BenchHost") {}
 
+const jagrData = benchDataFromTables(
+  Schema.decodeUnknownSync(EgoTables)(jagrPreview.tables)
+);
 const egoData: BenchData = benchDataFromTables(samples.ego.tables);
 const leagueData: BenchData = benchDataFromTables(samples.league.tables);
 
 /** The dataset the chosen source names; none for `file` until a file has loaded. */
 export function selectedData(context: BenchContext): Option.Option<BenchData> {
   switch (context.source) {
+    case "jagr": {
+      return Option.some(jagrData);
+    }
     case "ego": {
       return Option.some(egoData);
     }
@@ -171,7 +178,7 @@ export const benchMachine = setupEffect({
 }).createMachine({
   context: ({ input }) => ({
     renderer: input.renderer,
-    source: "league",
+    source: "jagr",
     loaded: null,
     results: [],
     note: "",
