@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 20262027,
-  "fetchedAt": "2026-11-24T02:19:27.676Z",
+  "fetchedAt": "2026-12-02T12:17:00.494Z",
   "sources": [
     "https://api-web.nhle.com/v1/club-schedule-season/ANA/20262027",
     "https://api-web.nhle.com/v1/club-schedule-season/BOS/20262027",
@@ -6269,11 +6269,15 @@
       "gameType": 2,
       "date": "2026-11-23",
       "startTimeUTC": "2026-11-24T00:00:00Z",
-      "state": "CRIT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NJD",
       "awayTeam": "CBJ",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020379,
@@ -6281,11 +6285,15 @@
       "gameType": 2,
       "date": "2026-11-23",
       "startTimeUTC": "2026-11-24T00:30:00Z",
-      "state": "LIVE",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "MTL",
       "awayTeam": "LAK",
-      "result": null
+      "result": {
+        "homeScore": 1,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020380,
@@ -6293,11 +6301,15 @@
       "gameType": 2,
       "date": "2026-11-23",
       "startTimeUTC": "2026-11-24T00:30:00Z",
-      "state": "LIVE",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "OTT",
       "awayTeam": "CGY",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 1,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020381,
@@ -6305,11 +6317,15 @@
       "gameType": 2,
       "date": "2026-11-23",
       "startTimeUTC": "2026-11-24T00:30:00Z",
-      "state": "LIVE",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NYI",
       "awayTeam": "TOR",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 4,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020382,
@@ -6317,11 +6333,15 @@
       "gameType": 2,
       "date": "2026-11-23",
       "startTimeUTC": "2026-11-24T00:30:00Z",
-      "state": "LIVE",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "WPG",
       "awayTeam": "UTA",
-      "result": null
+      "result": {
+        "homeScore": 4,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020383,
@@ -6329,11 +6349,15 @@
       "gameType": 2,
       "date": "2026-11-23",
       "startTimeUTC": "2026-11-24T02:40:00Z",
-      "state": "PRE",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "SEA",
       "awayTeam": "ANA",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020384,
@@ -6341,11 +6365,15 @@
       "gameType": 2,
       "date": "2026-11-23",
       "startTimeUTC": "2026-11-24T03:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "SJS",
       "awayTeam": "MIN",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 5,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020385,
@@ -6353,11 +6381,15 @@
       "gameType": 2,
       "date": "2026-11-24",
       "startTimeUTC": "2026-11-25T01:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "EDM",
       "awayTeam": "VGK",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 5,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020386,
@@ -6365,11 +6397,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "BOS",
       "awayTeam": "WPG",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 4,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020387,
@@ -6377,11 +6413,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "BUF",
       "awayTeam": "NYR",
-      "result": null
+      "result": {
+        "homeScore": 5,
+        "awayScore": 1,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020388,
@@ -6389,11 +6429,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "TBL",
       "awayTeam": "CAR",
-      "result": null
+      "result": {
+        "homeScore": 1,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020389,
@@ -6401,11 +6445,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "FLA",
       "awayTeam": "OTT",
-      "result": null
+      "result": {
+        "homeScore": 5,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020390,
@@ -6413,11 +6461,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NYI",
       "awayTeam": "STL",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 2,
+        "decision": "SO"
+      }
     },
     {
       "id": 2026020391,
@@ -6425,11 +6477,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "PIT",
       "awayTeam": "CGY",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 6,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020392,
@@ -6437,11 +6493,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "WSH",
       "awayTeam": "PHI",
-      "result": null
+      "result": {
+        "homeScore": 7,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020393,
@@ -6449,11 +6509,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "CBJ",
       "awayTeam": "NJD",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 3,
+        "decision": "SO"
+      }
     },
     {
       "id": 2026020394,
@@ -6461,11 +6525,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T00:30:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "DET",
       "awayTeam": "VAN",
-      "result": null
+      "result": {
+        "homeScore": 5,
+        "awayScore": 1,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020395,
@@ -6473,11 +6541,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T01:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "DAL",
       "awayTeam": "NSH",
-      "result": null
+      "result": {
+        "homeScore": 1,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020396,
@@ -6485,11 +6557,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T01:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "MIN",
       "awayTeam": "UTA",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 4,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020397,
@@ -6497,11 +6573,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T02:30:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "COL",
       "awayTeam": "MTL",
-      "result": null
+      "result": {
+        "homeScore": 6,
+        "awayScore": 0,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020399,
@@ -6509,11 +6589,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T02:40:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "SEA",
       "awayTeam": "CHI",
-      "result": null
+      "result": {
+        "homeScore": 1,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020398,
@@ -6521,11 +6605,15 @@
       "gameType": 2,
       "date": "2026-11-25",
       "startTimeUTC": "2026-11-26T03:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "ANA",
       "awayTeam": "SJS",
-      "result": null
+      "result": {
+        "homeScore": 7,
+        "awayScore": 0,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020400,
@@ -6533,11 +6621,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-27T18:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "BOS",
       "awayTeam": "TOR",
-      "result": null
+      "result": {
+        "homeScore": 1,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020401,
@@ -6545,11 +6637,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-27T18:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NJD",
       "awayTeam": "CGY",
-      "result": null
+      "result": {
+        "homeScore": 5,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020402,
@@ -6557,11 +6653,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-27T18:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NSH",
       "awayTeam": "UTA",
-      "result": null
+      "result": {
+        "homeScore": 5,
+        "awayScore": 6,
+        "decision": "SO"
+      }
     },
     {
       "id": 2026020403,
@@ -6569,11 +6669,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-27T19:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "STL",
       "awayTeam": "DAL",
-      "result": null
+      "result": {
+        "homeScore": 5,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020404,
@@ -6581,11 +6685,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-27T20:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "TBL",
       "awayTeam": "OTT",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 6,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020405,
@@ -6593,11 +6701,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-27T20:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "PHI",
       "awayTeam": "VAN",
-      "result": null
+      "result": {
+        "homeScore": 5,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020406,
@@ -6605,11 +6717,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-27T20:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "WSH",
       "awayTeam": "FLA",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020407,
@@ -6617,11 +6733,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-27T20:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "CBJ",
       "awayTeam": "DET",
-      "result": null
+      "result": {
+        "homeScore": 0,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020408,
@@ -6629,11 +6749,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-27T21:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "MIN",
       "awayTeam": "COL",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 4,
+        "decision": "SO"
+      }
     },
     {
       "id": 2026020409,
@@ -6641,11 +6765,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-27T21:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "ANA",
       "awayTeam": "LAK",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 5,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020410,
@@ -6653,11 +6781,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-27T21:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "SJS",
       "awayTeam": "VGK",
-      "result": null
+      "result": {
+        "homeScore": 4,
+        "awayScore": 1,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020411,
@@ -6665,11 +6797,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-27T22:30:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "CHI",
       "awayTeam": "NYR",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 1,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020412,
@@ -6677,11 +6813,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-28T00:30:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NYI",
       "awayTeam": "WPG",
-      "result": null
+      "result": {
+        "homeScore": 1,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020413,
@@ -6689,11 +6829,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-28T01:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "BUF",
       "awayTeam": "PIT",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 6,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020414,
@@ -6701,11 +6845,15 @@
       "gameType": 2,
       "date": "2026-11-27",
       "startTimeUTC": "2026-11-28T01:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "EDM",
       "awayTeam": "SEA",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 4,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020415,
@@ -6713,11 +6861,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-28T21:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "VGK",
       "awayTeam": "MTL",
-      "result": null
+      "result": {
+        "homeScore": 6,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020416,
@@ -6725,11 +6877,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-28T23:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "FLA",
       "awayTeam": "TBL",
-      "result": null
+      "result": {
+        "homeScore": 1,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020417,
@@ -6737,11 +6893,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-29T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "DET",
       "awayTeam": "NSH",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020418,
@@ -6749,11 +6909,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-29T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NJD",
       "awayTeam": "WPG",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 1,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020419,
@@ -6761,11 +6925,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-29T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NYR",
       "awayTeam": "CGY",
-      "result": null
+      "result": {
+        "homeScore": 1,
+        "awayScore": 0,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020420,
@@ -6773,11 +6941,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-29T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "PIT",
       "awayTeam": "TOR",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 2,
+        "decision": "OT"
+      }
     },
     {
       "id": 2026020421,
@@ -6785,11 +6957,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-29T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "CAR",
       "awayTeam": "OTT",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020422,
@@ -6797,11 +6973,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-29T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "STL",
       "awayTeam": "WSH",
-      "result": null
+      "result": {
+        "homeScore": 1,
+        "awayScore": 4,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020423,
@@ -6809,11 +6989,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-29T00:30:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "PHI",
       "awayTeam": "NYI",
-      "result": null
+      "result": {
+        "homeScore": 1,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020424,
@@ -6821,11 +7005,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-29T01:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "DAL",
       "awayTeam": "UTA",
-      "result": null
+      "result": {
+        "homeScore": 7,
+        "awayScore": 4,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020425,
@@ -6833,11 +7021,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-29T02:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "COL",
       "awayTeam": "SJS",
-      "result": null
+      "result": {
+        "homeScore": 6,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020426,
@@ -6845,11 +7037,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-29T02:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "LAK",
       "awayTeam": "ANA",
-      "result": null
+      "result": {
+        "homeScore": 5,
+        "awayScore": 4,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020427,
@@ -6857,11 +7053,15 @@
       "gameType": 2,
       "date": "2026-11-28",
       "startTimeUTC": "2026-11-29T03:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "SEA",
       "awayTeam": "EDM",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 3,
+        "decision": "OT"
+      }
     },
     {
       "id": 2026020428,
@@ -6869,11 +7069,15 @@
       "gameType": 2,
       "date": "2026-11-29",
       "startTimeUTC": "2026-11-29T19:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "CHI",
       "awayTeam": "MIN",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020429,
@@ -6881,11 +7085,15 @@
       "gameType": 2,
       "date": "2026-11-29",
       "startTimeUTC": "2026-11-29T22:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "BOS",
       "awayTeam": "VAN",
-      "result": null
+      "result": {
+        "homeScore": 4,
+        "awayScore": 3,
+        "decision": "OT"
+      }
     },
     {
       "id": 2026020430,
@@ -6893,11 +7101,15 @@
       "gameType": 2,
       "date": "2026-11-30",
       "startTimeUTC": "2026-11-30T18:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NSH",
       "awayTeam": "OTT",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020431,
@@ -6905,11 +7117,15 @@
       "gameType": 2,
       "date": "2026-11-30",
       "startTimeUTC": "2026-12-01T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NYR",
       "awayTeam": "CAR",
-      "result": null
+      "result": {
+        "homeScore": 0,
+        "awayScore": 5,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020432,
@@ -6917,11 +7133,15 @@
       "gameType": 2,
       "date": "2026-11-30",
       "startTimeUTC": "2026-12-01T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "PIT",
       "awayTeam": "CBJ",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 5,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020433,
@@ -6929,11 +7149,15 @@
       "gameType": 2,
       "date": "2026-11-30",
       "startTimeUTC": "2026-12-01T00:30:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "TOR",
       "awayTeam": "PHI",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020434,
@@ -6941,11 +7165,15 @@
       "gameType": 2,
       "date": "2026-11-30",
       "startTimeUTC": "2026-12-01T00:30:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "WPG",
       "awayTeam": "CHI",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020435,
@@ -6953,11 +7181,15 @@
       "gameType": 2,
       "date": "2026-11-30",
       "startTimeUTC": "2026-12-01T02:30:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "UTA",
       "awayTeam": "MTL",
-      "result": null
+      "result": {
+        "homeScore": 1,
+        "awayScore": 0,
+        "decision": "OT"
+      }
     },
     {
       "id": 2026020436,
@@ -6965,11 +7197,15 @@
       "gameType": 2,
       "date": "2026-12-01",
       "startTimeUTC": "2026-12-02T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "DET",
       "awayTeam": "CGY",
-      "result": null
+      "result": {
+        "homeScore": 1,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020438,
@@ -6977,11 +7213,15 @@
       "gameType": 2,
       "date": "2026-12-01",
       "startTimeUTC": "2026-12-02T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NYI",
       "awayTeam": "FLA",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 6,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020439,
@@ -6989,11 +7229,15 @@
       "gameType": 2,
       "date": "2026-12-01",
       "startTimeUTC": "2026-12-02T00:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "WSH",
       "awayTeam": "VAN",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 0,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020437,
@@ -7001,11 +7245,15 @@
       "gameType": 2,
       "date": "2026-12-01",
       "startTimeUTC": "2026-12-02T00:30:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NJD",
       "awayTeam": "SJS",
-      "result": null
+      "result": {
+        "homeScore": 5,
+        "awayScore": 2,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020440,
@@ -7013,11 +7261,15 @@
       "gameType": 2,
       "date": "2026-12-01",
       "startTimeUTC": "2026-12-02T01:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "BOS",
       "awayTeam": "COL",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 6,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020441,
@@ -7025,11 +7277,15 @@
       "gameType": 2,
       "date": "2026-12-01",
       "startTimeUTC": "2026-12-02T01:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "EDM",
       "awayTeam": "BUF",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 2,
+        "decision": "SO"
+      }
     },
     {
       "id": 2026020442,
@@ -7037,11 +7293,15 @@
       "gameType": 2,
       "date": "2026-12-01",
       "startTimeUTC": "2026-12-02T02:40:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "SEA",
       "awayTeam": "DAL",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 4,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020443,
@@ -7049,11 +7309,15 @@
       "gameType": 2,
       "date": "2026-12-01",
       "startTimeUTC": "2026-12-02T03:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "ANA",
       "awayTeam": "MIN",
-      "result": null
+      "result": {
+        "homeScore": 4,
+        "awayScore": 5,
+        "decision": "OT"
+      }
     },
     {
       "id": 2026020444,
@@ -7061,11 +7325,15 @@
       "gameType": 2,
       "date": "2026-12-01",
       "startTimeUTC": "2026-12-02T03:00:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "LAK",
       "awayTeam": "VGK",
-      "result": null
+      "result": {
+        "homeScore": 4,
+        "awayScore": 3,
+        "decision": "SO"
+      }
     },
     {
       "id": 2026020445,
