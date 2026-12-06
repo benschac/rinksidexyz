@@ -1,0 +1,35 @@
+data/boxscores/20262027/2026020334.json
+  s_ed2c0d862365bf::t_7196728f98eda0 1-929
+data/boxscores/20262027/2026020338.json
+  s_ed2c0d862365bf::t_6c12d02e404376 1-930
+data/boxscores/20262027/2026020339.json
+  s_ed2c0d862365bf::t_1d23f641368cea 1-927
+data/boxscores/20262027/2026020340.json
+  s_ed2c0d862365bf::t_fb1db778aaf211 1-927
+data/boxscores/20262027/2026020341.json
+  s_ed2c0d862365bf::t_64095580428388 1-920
+data/boxscores/20262027/2026020468.json
+  s_ed2c0d862365bf::t_215f625edaa7dc 1-928
+data/boxscores/20262027/2026020469.json
+  s_ed2c0d862365bf::t_7c8d64c82264c8 1-921
+data/boxscores/20262027/2026020470.json
+  s_ed2c0d862365bf::t_29126ff9f43bf3 1-917
+data/boxscores/20262027/2026020471.json
+  s_ed2c0d862365bf::t_0cb1bd6b2a9b15 1-930
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e687468d64daf8e747fbbbe5e4f32b1716a7c2c8",
+  "prompts": {},
+  "sessions": {
+    "s_ed2c0d862365bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c2f6-3235-7e31-b3e7-bb45bf5a75d4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
