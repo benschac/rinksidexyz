@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 20262027,
-  "fetchedAt": "2026-12-06T23:12:01.122Z",
+  "fetchedAt": "2026-12-07T01:56:52.646Z",
   "sources": [
     "https://api-web.nhle.com/v1/club-schedule-season/ANA/20262027",
     "https://api-web.nhle.com/v1/club-schedule-season/BOS/20262027",
@@ -7837,7 +7837,7 @@
       "gameType": 2,
       "date": "2026-12-06",
       "startTimeUTC": "2026-12-06T20:00:00Z",
-      "state": "FINAL",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "PIT",
       "awayTeam": "SJS",
@@ -7853,11 +7853,15 @@
       "gameType": 2,
       "date": "2026-12-06",
       "startTimeUTC": "2026-12-06T22:00:00Z",
-      "state": "LIVE",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "STL",
       "awayTeam": "NSH",
-      "result": null
+      "result": {
+        "homeScore": 5,
+        "awayScore": 4,
+        "decision": "OT"
+      }
     },
     {
       "id": 2026020478,
@@ -7865,7 +7869,7 @@
       "gameType": 2,
       "date": "2026-12-06",
       "startTimeUTC": "2026-12-07T00:00:00Z",
-      "state": "FUT",
+      "state": "LIVE",
       "scheduleState": "OK",
       "homeTeam": "MTL",
       "awayTeam": "OTT",
@@ -7877,7 +7881,7 @@
       "gameType": 2,
       "date": "2026-12-06",
       "startTimeUTC": "2026-12-07T00:00:00Z",
-      "state": "FUT",
+      "state": "LIVE",
       "scheduleState": "OK",
       "homeTeam": "CHI",
       "awayTeam": "EDM",
@@ -7889,7 +7893,7 @@
       "gameType": 2,
       "date": "2026-12-06",
       "startTimeUTC": "2026-12-07T01:00:00Z",
-      "state": "FUT",
+      "state": "LIVE",
       "scheduleState": "OK",
       "homeTeam": "ANA",
       "awayTeam": "WPG",
@@ -7901,7 +7905,7 @@
       "gameType": 2,
       "date": "2026-12-06",
       "startTimeUTC": "2026-12-07T01:00:00Z",
-      "state": "FUT",
+      "state": "LIVE",
       "scheduleState": "OK",
       "homeTeam": "SEA",
       "awayTeam": "BUF",
