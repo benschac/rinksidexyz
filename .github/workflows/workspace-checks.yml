@@ -49,6 +49,12 @@ jobs:
       - name: Install the One CLI
         if: steps.changes.outputs.web == 'true'
         run: bun run --cwd apps/web one:install
-      - name: Build the web app
+      - name: Build the web app as Vercel builds it
         if: steps.changes.outputs.web == 'true'
+        env:
+          VERCEL: "1"
         run: bun run --cwd apps/web build
+      # Runs a copy of the packaged function outside the checkout; without a history file, /api/history must answer HistoryUnavailable.
+      - name: Check the Vercel build output
+        if: steps.changes.outputs.web == 'true'
+        run: node apps/web/scripts/check-vercel-output.mjs apps/web/.vercel/output
