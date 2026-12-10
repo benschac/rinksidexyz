@@ -1,0 +1,59 @@
+data/boxscores/20262027/2026020398.json
+  s_3a260c38ba9117::t_3a81c4a29a35ab 1-920
+data/boxscores/20262027/2026020400.json
+  s_3a260c38ba9117::t_5b9f4c5aaceda7 1-940
+data/boxscores/20262027/2026020401.json
+  s_3a260c38ba9117::t_db12eafe2e4508 1-925
+data/boxscores/20262027/2026020402.json
+  s_3a260c38ba9117::t_e5840021ab8f46 1-926
+data/boxscores/20262027/2026020403.json
+  s_3a260c38ba9117::t_463e9b55983799 1-921
+data/boxscores/20262027/2026020404.json
+  s_3a260c38ba9117::t_1925af96a0a1d2 1-924
+data/boxscores/20262027/2026020405.json
+  s_3a260c38ba9117::t_9aac550b59998a 1-923
+data/boxscores/20262027/2026020406.json
+  s_3a260c38ba9117::t_4323219ccf8866 1-922
+data/boxscores/20262027/2026020407.json
+  s_3a260c38ba9117::t_e73b89d120dac2 1-926
+data/boxscores/20262027/2026020408.json
+  s_3a260c38ba9117::t_3d98e61523811d 1-918
+data/boxscores/20262027/2026020409.json
+  s_3a260c38ba9117::t_15d4bf96984d0d 1-920
+data/boxscores/20262027/2026020410.json
+  s_3a260c38ba9117::t_239b3e95399442 1-918
+data/boxscores/20262027/2026020411.json
+  s_3a260c38ba9117::t_bea3e40559419e 1-919
+data/boxscores/20262027/2026020412.json
+  s_3a260c38ba9117::t_9638d6d4861f9e 1-926
+data/boxscores/20262027/2026020413.json
+  s_3a260c38ba9117::t_d2cda6610934fc 1-918
+data/boxscores/20262027/2026020414.json
+  s_3a260c38ba9117::t_840fccaeddd5f2 1-916
+data/boxscores/20262027/2026020466.json
+  s_3a260c38ba9117::t_87a4d07f91514e 4,76,433,436-437,446-447,476,855
+data/boxscores/20262027/2026020478.json
+  s_3a260c38ba9117::t_a3c3a0042a359f 1-915
+data/boxscores/20262027/2026020479.json
+  s_3a260c38ba9117::t_11133d0f4a5145 1-919
+data/boxscores/20262027/2026020480.json
+  s_3a260c38ba9117::t_81b2db9427f6f9 1-925
+data/boxscores/20262027/2026020481.json
+  s_3a260c38ba9117::t_c018cac986cf18 1-915
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0d8b56fef34d3c40cbef2cde26e310912e1bede3",
+  "prompts": {},
+  "sessions": {
+    "s_3a260c38ba9117": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25160-efbc-7ca2-9e07-420b29dbc54d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
