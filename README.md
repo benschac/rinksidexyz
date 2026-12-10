@@ -27,17 +27,17 @@ bun install --frozen-lockfile
 bun run data:serve
 
 # Terminal 2: start the web app
-bun run --cwd apps/web dev --hostname 127.0.0.1 --port 4173
+bun run --cwd apps/web dev --port 4173
 ```
 
-Open [localhost:4173](http://127.0.0.1:4173). Next serves `/api` from the route handlers in `apps/web/app/api`. Team links such as `/team/NJD` open a poster directly; legacy `#team/NJD` links still work.
+Open [localhost:4173](http://127.0.0.1:4173). One serves `/api` from the `+api.ts` routes in `apps/web/app/api`. Team links such as `/team/NJD` open a poster directly; legacy `#team/NJD` links still work.
 
 The season poster uses committed snapshots. History queries additionally need a serving database. In web development, `/api/history` automatically uses an existing `data/history/nhl-serve.sqlite` when no deployment copy is staged. Build it from an imported history database with `bun run data:build:serving`. To use a different file, set `HISTORY_DB=/absolute/path/to/nhl-serve.sqlite` when starting the web app. The standalone API enables history with `bun run data:serve --history /absolute/path/to/nhl-serve.sqlite`; that flag does not configure the web app’s separate route handler.
 
 The build’s `history:fetch` task downloads and verifies the artifact referenced by `data/history/serving.json` when that pointer exists. Production uses that staged file or an explicit `HISTORY_DB`, never the development fallback. A missing pointer is allowed, but history data is then unavailable unless supplied separately. Restart the web server after changing the history file configuration.
 
 ```sh
-bun run build       # Build the workspaces; web output is apps/web/.next
+bun run build       # Build the workspaces; web output is apps/web/dist
 bun run preview     # Build and serve the web production output
 ```
 
@@ -47,7 +47,7 @@ Bun manages dependencies; Turborepo coordinates workspace tasks. Each workspace 
 
 | Workspace | Responsibility |
 | --- | --- |
-| [`apps/web`](apps/web) | Next.js, React, and Tamagui application; XState interaction state; API route handlers and social cards |
+| [`apps/web`](apps/web) | One, React, and Tamagui application; XState interaction state; API routes and social cards |
 | [`apps/api`](apps/api) | Effect HTTP/RPC server; snapshot, box-score, and history services |
 | [`packages/season`](packages/season) | Shared season schemas, calculations, and RPC contracts |
 | [`packages/history`](packages/history) | History contracts, graph algorithms, and query interfaces |
@@ -119,11 +119,11 @@ Each web build generates 1200×630 PNG cards and HTML metadata for all 32 team U
 
 Set `SITE_URL=https://www.rinkside.xyz` for the canonical production origin. Otherwise the build falls back to Vercel’s production URL, deployment URL, then `http://localhost:3000`. Preview deployments use their own URL for image assets.
 
-- [Social card layout](apps/web/social/card.ts), [crawler metadata](apps/web/social/metadata.ts), and [PNG route](apps/web/app/og/%5Bimage%5D/route.ts)
+- [Social card layout](apps/web/social/card.ts), [crawler metadata](apps/web/social/metadata.ts), and [build-time PNG cards](apps/web/scripts/build-og-images.ts)
 - [Asset sources and licenses](apps/web/public/assets/SOURCES.md)
 - [Design comparison notes](design-qa.md)
 
-Tamagui configuration lives in [`apps/web/tamagui.config.ts`](apps/web/tamagui.config.ts), with compiler options in [`apps/web/tamagui.build.ts`](apps/web/tamagui.build.ts). The Tamagui Next plugin handles compilation. After configuration changes, run `bun run generate:tamagui` to refresh the local prompt reference.
+Tamagui configuration lives in [`apps/web/tamagui.config.ts`](apps/web/tamagui.config.ts), with compiler options in [`apps/web/tamagui.build.ts`](apps/web/tamagui.build.ts). `tamagui build` compiles the components around `one build`. After configuration changes, run `bun run generate:tamagui` to refresh the local prompt reference.
 
 ## Credits
 
