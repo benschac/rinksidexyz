@@ -24,10 +24,10 @@
         "$TURBO_ROOT$/lint/**"
       ],
       "outputs": [
-        ".next/**",
-        "!.next/cache/**",
+        ".vercel/output/**",
         "dist/**",
-        "public/viz-frame/**",
+        "generated/**",
+        "public/og/**",
         "src/tamagui.generated.css"
       ]
     },

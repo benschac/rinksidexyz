@@ -2,7 +2,6 @@ import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import type { ChildProcess } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, readdirSync } from "node:fs";
-import { createRequire } from "node:module";
 import { createServer } from "node:net";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -24,20 +23,18 @@ import {
   rpcBoxscoreSourceLayer,
 } from "../src/season-source.ts";
 
-// This test exercises the production build Next emits, not the route TypeScript. Build first:
+// This test exercises the production build `one build` emits, not the route TypeScript. Build first:
 //   bun run build
 const web = fileURLToPath(new URL("..", import.meta.url));
-const apiDist = fileURLToPath(new URL("../../api/dist/", import.meta.url));
 const archive = fileURLToPath(
   new URL("../../../data/boxscores/20262027/", import.meta.url)
 );
-const next = join(web, ".next");
+const dist = join(web, "dist");
 const missingBuild = [
   [
-    join(apiDist, "web-handler.js"),
-    "the built API (run `bun run --cwd ../api build`)",
+    join(dist, "server/serve.mjs"),
+    "the One production build (run `bun run build`)",
   ],
-  [join(next, "BUILD_ID"), "the Next production build (run `bun run build`)"],
 ].flatMap(([path, what]) => (existsSync(path) ? [] : [what]));
 assert.deepEqual(
   missingBuild,
@@ -51,11 +48,8 @@ const gameIds = Arr.sort(
   ),
   Order.Number
 );
-const apiChunks = readdirSync(apiDist).filter((file) =>
-  /^chunk-.*\.js$/.test(file)
-);
 
-// What only the API handler or an archived box score contains. The compiled route must hold none of it.
+// What only the API handler or an archived box score contains. The browser bundles must hold none of it.
 const handlerMarkers = [
   "Unsupported query parameters",
   "api-web.nhle.com/v1/gamecenter",
@@ -69,57 +63,31 @@ const filesUnder = (directory: string): string[] =>
       ? filesUnder(join(directory, entry.name))
       : [join(directory, entry.name)]
   );
-const compiledJs = [
-  ...filesUnder(join(next, "server")),
-  ...filesUnder(join(next, "static")),
-].filter((file) => file.endsWith(".js"));
+const serverChunk = /[\\/]dist[\\/]server[\\/]chunk-[^/\\]*\.mjs$/;
 
-test("the API routes were compiled with the handler left external", () => {
-  // Turbopack puts each route's code in shared server chunks, so look for the runtime import there.
-  const serverJs = compiledJs.filter((file) =>
-    file.startsWith(join(next, "server"))
+test("no browser bundle holds handler code or box-score data", () => {
+  const clientJs = filesUnder(join(dist, "assets")).filter((file) =>
+    file.endsWith(".js")
   );
-  const serverText = serverJs.map((file) => readFileSync(file, "utf-8"));
-  for (const handler of ["web-handler", "history-handler"])
-    assert.ok(
-      serverText.some((text) =>
-        text.includes(`import("@nhl-reddit-stats/api/${handler}")`)
-      ),
-      `no route imports the built API ${handler} at runtime`
-    );
-});
-
-test("no Next server output holds handler code or box-score data", () => {
-  assert.ok(compiledJs.length > 0);
-  for (const file of compiledJs) {
+  assert.ok(clientJs.length > 0);
+  for (const file of clientJs) {
     const text = readFileSync(file, "utf-8");
     for (const marker of handlerMarkers)
       assert.ok(!text.includes(marker), `${file} contains "${marker}"`);
   }
-  assert.equal(
-    filesUnder(next).filter((file) => /[\\/]chunk-[0-9a-z]+\.js$/.test(file))
-      .length,
-    0,
-    "Next must not emit its own copy of the box-score chunks"
+});
+
+test("the server bundle keeps at least one chunk file per archived game", () => {
+  const chunks = filesUnder(join(dist, "server")).filter((file) =>
+    serverChunk.test(file)
+  );
+  assert.ok(
+    chunks.length >= gameIds.length,
+    `expected a server chunk per archived game (${gameIds.length}), found ${chunks.length} chunks`
   );
 });
 
-test("the API stays one chunk file per archived game, traced as files", () => {
-  assert.equal(apiChunks.length, gameIds.length);
-  const trace = Schema.decodeUnknownSync(
-    Schema.fromJsonString(Schema.Struct({ files: Schema.Array(Schema.String) }))
-  )(readFileSync(join(next, "server/app/api/rpc/route.js.nft.json"), "utf-8"));
-  const traced = trace.files.filter((file) =>
-    /api\/dist\/(chunk-[^/]*|web-handler)\.js$/.test(file)
-  );
-  assert.ok(traced.some((file) => file.endsWith("web-handler.js")));
-  assert.equal(
-    traced.filter((file) => /chunk-[^/]*\.js$/.test(file)).length,
-    apiChunks.length
-  );
-});
-
-// Run the built server with a loader hook that records every API chunk Node loads.
+// Run the built server with a loader hook that records every server chunk Node loads.
 const freePort = Effect.callback<number>((resume) => {
   const server = createServer();
   server.once("error", (error) => {
@@ -171,7 +139,7 @@ const request = (
 const recorder = `import { registerHooks } from 'node:module'
 import { appendFileSync } from 'node:fs'
 registerHooks({ load(url, context, nextLoad) {
-  if (/\\/api\\/dist\\/[^/]*\\.js$/.test(url)) appendFileSync(process.env.API_LOAD_LOG, url + '\\n')
+  if (/\\/dist\\/server\\/chunk-[^/]*\\.mjs$/.test(url)) appendFileSync(process.env.API_LOAD_LOG, url + '\\n')
   return nextLoad(url, context)
 } })`;
 const loaded = (log: string) =>
@@ -188,19 +156,16 @@ before(async () => {
   const port = await Effect.runPromise(freePort);
   origin = `http://127.0.0.1:${port}`;
   log = join(mkdtempSync(join(tmpdir(), "api-routes-")), "api-loads.log");
-  const nextBin = createRequire(import.meta.url).resolve("next/dist/bin/next");
-  server = spawn(
-    process.execPath,
-    [nextBin, "start", "-p", String(port), "-H", "127.0.0.1"],
-    {
-      cwd: web,
-      env: {
-        ...process.env,
-        API_LOAD_LOG: log,
-        NODE_OPTIONS: `--import=data:text/javascript,${encodeURIComponent(recorder)}`,
-      },
-    }
-  );
+  server = spawn(process.execPath, [join(dist, "server/serve.mjs")], {
+    cwd: web,
+    env: {
+      ...process.env,
+      PORT: String(port),
+      HOST: "127.0.0.1",
+      API_LOAD_LOG: log,
+      NODE_OPTIONS: `--import=data:text/javascript,${encodeURIComponent(recorder)}`,
+    },
+  });
   server.stdout?.on("data", (chunk: Buffer) => {
     serverOutput += chunk.toString();
   });
@@ -211,7 +176,7 @@ before(async () => {
   await Effect.runPromise(
     Effect.suspend(() => {
       if (child.exitCode !== null)
-        assert.fail(`next start exited early:\n${serverOutput}`);
+        assert.fail(`the built server exited early:\n${serverOutput}`);
       return send(`${origin}/api/games?team=ANA`);
     }).pipe(
       Effect.retry({
@@ -220,7 +185,7 @@ before(async () => {
       }),
       Effect.catch(() =>
         Effect.sync(() =>
-          assert.fail(`next start did not answer:\n${serverOutput}`)
+          assert.fail(`the built server did not answer:\n${serverOutput}`)
         )
       )
     )
@@ -231,7 +196,7 @@ after(() => {
   server?.kill();
 });
 
-test("under next start, GET /api/games answers JSON", async () => {
+test("under the built server, GET /api/games answers JSON", async () => {
   const response = await request(`${origin}/api/games?team=ANA`);
   assert.equal(response.status, 200);
   assert.match(response.contentType, /application\/json/);
@@ -271,17 +236,8 @@ test("the rpc route rejects oversized POSTs", async () => {
   assert.equal(oversized.status, 413);
 });
 
-test("each box-score request through next start loads exactly one chunk file", async () => {
+test("each box-score request through the built server loads exactly one new chunk file", async () => {
   // The handler is already loaded by the requests above, so only box-score chunks can appear from here.
-  const handlerLoads = loaded(log);
-  assert.ok(
-    handlerLoads.some((url) => url.endsWith("/web-handler.js")),
-    "the route must load the built web-handler.js"
-  );
-  assert.equal(
-    handlerLoads.filter((url) => /\/chunk-[^/]*\.js$/.test(url)).length,
-    0
-  );
   const loadBox = (gameId: number) =>
     Effect.runPromise(
       Effect.gen(function* () {
@@ -289,14 +245,19 @@ test("each box-score request through next start loads exactly one chunk file", a
         return yield* source.load(gameId);
       }).pipe(Effect.provide(rpcBoxscoreSourceLayer(`${origin}/api/rpc`)))
     );
-  for (const [index, gameId] of [gameIds[0], gameIds[1]].entries()) {
+  for (const gameId of [gameIds[0], gameIds[1]]) {
+    const loadedBefore = loaded(log).length;
     const box = await loadBox(gameId);
     assert.equal(box.gameId, gameId);
-    const chunks = loaded(log).filter((url) => /\/chunk-[^/]*\.js$/.test(url));
-    assert.equal(chunks.length, index + 1);
-    const chunk = readFileSync(fileURLToPath(chunks[index]), "utf-8");
+    const added = loaded(log).slice(loadedBefore);
+    assert.equal(
+      added.length,
+      1,
+      `game ${gameId} loaded ${added.length} chunks`
+    );
+    const chunk = readFileSync(fileURLToPath(added[0] ?? ""), "utf-8");
     assert.ok(
-      chunk.includes(`/${gameId}.json`),
+      chunk.includes(String(gameId)),
       "the loaded chunk must be that game"
     );
   }

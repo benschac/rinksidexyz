@@ -5,8 +5,8 @@ import { loggerLayer } from "../../../lib/logger.mjs";
 import { findHistoryFile } from "./history-file.ts";
 import { History, HistoryRoutes } from "./history-routes.ts";
 
-// Vercel runs the function with its root as `process.cwd()`. `includeFiles` in `apps/web/vercel.json` keeps the
-// repo-relative path, so the file sits at `apps/web/history-data/nhl-serve.sqlite` under that root (checked by
+// Vercel runs the function with its root as `process.cwd()`. `apps/web/scripts/finish-vercel-output.ts` copies the
+// file to `apps/web/history-data/nhl-serve.sqlite` under that root (checked by
 // `apps/web/scripts/check-vercel-output.mjs`). `HISTORY_DB` overrides it for local serving and tests.
 const historyLayer = Layer.unwrap(
   Effect.gen(function* () {

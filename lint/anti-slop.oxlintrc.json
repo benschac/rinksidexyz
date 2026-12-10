@@ -138,8 +138,8 @@
         "**/src/main.ts",
         "**/scripts/**",
         "**/evals/run.ts",
-        "**/app/**/page.tsx",
-        "**/app/**/route.ts",
+        "**/app/**/_layout*.tsx",
+        "**/app/**/_middleware.ts",
         "**/src/viz/frame/main.ts"
       ],
       "rules": {

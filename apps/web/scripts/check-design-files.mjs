@@ -10,7 +10,8 @@ const excluded = new Set([
   "dist",
   ".tamagui",
   ".turbo",
-  ".next",
+  ".vercel",
+  ".one",
   ".git",
 ]);
 const failures = [];
