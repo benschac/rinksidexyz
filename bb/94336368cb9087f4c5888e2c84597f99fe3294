@@ -1,0 +1,35 @@
+lint/ultracite.ts
+  s_577fc69aeee270::t_3dbd2dad0c45ae 78
+lint/anti-slop-jev.oxlintrc.json
+  s_577fc69aeee270::t_4ca0a01bf38142 9
+lint/oxlint.ts
+  s_577fc69aeee270::t_c7f3617ac0fb2d 62-63
+AGENTS.md
+  s_577fc69aeee270::t_10c58d7a2895c4 58
+  s_577fc69aeee270::t_04e9c80d754516 161
+  s_577fc69aeee270::t_d7c4485db141de 104
+  s_577fc69aeee270::t_eec36c606f1331 100
+README.md
+  s_577fc69aeee270::t_6d546920062230 126
+  s_577fc69aeee270::t_6e0c28621e544b 40
+  s_577fc69aeee270::t_7f0f26ff8d5a93 122
+  s_577fc69aeee270::t_5f096896ac12a8 33
+  s_577fc69aeee270::t_b5fe7fec1e9147 30
+  s_577fc69aeee270::t_db37854bc6607c 50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bb94336368cb9087f4c5888e2c84597f99fe3294",
+  "prompts": {},
+  "sessions": {
+    "s_577fc69aeee270": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e0e909de-fc95-4591-880f-18018e15c234",
+        "model": "unknown"
+      },
+      "human_author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
