@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 20262027,
-  "fetchedAt": "2026-12-10T01:46:40.279Z",
+  "fetchedAt": "2026-12-10T22:12:21.658Z",
   "sources": [
     "https://api-web.nhle.com/v1/club-schedule-season/ANA/20262027",
     "https://api-web.nhle.com/v1/club-schedule-season/BOS/20262027",
@@ -8157,11 +8157,15 @@
       "gameType": 2,
       "date": "2026-12-09",
       "startTimeUTC": "2026-12-10T00:00:00Z",
-      "state": "LIVE",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "NJD",
       "awayTeam": "DET",
-      "result": null
+      "result": {
+        "homeScore": 7,
+        "awayScore": 1,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020497,
@@ -8169,11 +8173,15 @@
       "gameType": 2,
       "date": "2026-12-09",
       "startTimeUTC": "2026-12-10T00:30:00Z",
-      "state": "LIVE",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "DAL",
       "awayTeam": "TOR",
-      "result": null
+      "result": {
+        "homeScore": 3,
+        "awayScore": 0,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020498,
@@ -8181,11 +8189,15 @@
       "gameType": 2,
       "date": "2026-12-09",
       "startTimeUTC": "2026-12-10T02:30:00Z",
-      "state": "FUT",
+      "state": "OFF",
       "scheduleState": "OK",
       "homeTeam": "LAK",
       "awayTeam": "SJS",
-      "result": null
+      "result": {
+        "homeScore": 6,
+        "awayScore": 3,
+        "decision": "REG"
+      }
     },
     {
       "id": 2026020499,

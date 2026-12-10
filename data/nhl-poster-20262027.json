@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 20262027,
-  "fetchedAt": "2026-12-10T01:48:22.301Z",
+  "fetchedAt": "2026-12-10T22:14:04.772Z",
   "completedGameIds": [
     2026020001,
     2026020002,
@@ -497,12 +497,15 @@
     2026020492,
     2026020493,
     2026020494,
-    2026020495
+    2026020495,
+    2026020496,
+    2026020497,
+    2026020498
   ],
   "standings": [
     {
       "team": "ANA",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 5,
       "wildcardSequence": 6,
       "points": 30,
@@ -510,7 +513,7 @@
     },
     {
       "team": "BOS",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 4,
       "wildcardSequence": 1,
       "points": 35,
@@ -518,7 +521,7 @@
     },
     {
       "team": "BUF",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 6,
       "wildcardSequence": 4,
       "points": 31,
@@ -526,7 +529,7 @@
     },
     {
       "team": "CAR",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 1,
       "wildcardSequence": 0,
       "points": 49,
@@ -534,7 +537,7 @@
     },
     {
       "team": "CBJ",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 6,
       "wildcardSequence": 6,
       "points": 27,
@@ -542,15 +545,15 @@
     },
     {
       "team": "CGY",
-      "date": "2026-12-08",
-      "divisionSequence": 6,
-      "wildcardSequence": 7,
+      "date": "2026-12-09",
+      "divisionSequence": 7,
+      "wildcardSequence": 8,
       "points": 28,
       "played": 32
     },
     {
       "team": "CHI",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 8,
       "wildcardSequence": 9,
       "points": 26,
@@ -558,7 +561,7 @@
     },
     {
       "team": "COL",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 2,
       "wildcardSequence": 0,
       "points": 43,
@@ -566,23 +569,23 @@
     },
     {
       "team": "DAL",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 3,
       "wildcardSequence": 0,
-      "points": 38,
-      "played": 29
+      "points": 40,
+      "played": 30
     },
     {
       "team": "DET",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 8,
       "wildcardSequence": 10,
       "points": 23,
-      "played": 29
+      "played": 30
     },
     {
       "team": "EDM",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 1,
       "wildcardSequence": 0,
       "points": 48,
@@ -590,7 +593,7 @@
     },
     {
       "team": "FLA",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 2,
       "wildcardSequence": 0,
       "points": 39,
@@ -598,15 +601,15 @@
     },
     {
       "team": "LAK",
-      "date": "2026-12-08",
-      "divisionSequence": 7,
-      "wildcardSequence": 8,
-      "points": 26,
-      "played": 27
+      "date": "2026-12-09",
+      "divisionSequence": 6,
+      "wildcardSequence": 7,
+      "points": 28,
+      "played": 28
     },
     {
       "team": "MIN",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 1,
       "wildcardSequence": 0,
       "points": 48,
@@ -614,7 +617,7 @@
     },
     {
       "team": "MTL",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 5,
       "wildcardSequence": 2,
       "points": 35,
@@ -622,15 +625,15 @@
     },
     {
       "team": "NJD",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 2,
       "wildcardSequence": 0,
-      "points": 46,
-      "played": 31
+      "points": 48,
+      "played": 32
     },
     {
       "team": "NSH",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 5,
       "wildcardSequence": 2,
       "points": 37,
@@ -638,7 +641,7 @@
     },
     {
       "team": "NYI",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 3,
       "wildcardSequence": 0,
       "points": 34,
@@ -646,7 +649,7 @@
     },
     {
       "team": "NYR",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 4,
       "wildcardSequence": 3,
       "points": 32,
@@ -654,7 +657,7 @@
     },
     {
       "team": "OTT",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 1,
       "wildcardSequence": 0,
       "points": 45,
@@ -662,7 +665,7 @@
     },
     {
       "team": "PHI",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 8,
       "wildcardSequence": 9,
       "points": 26,
@@ -670,7 +673,7 @@
     },
     {
       "team": "PIT",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 7,
       "wildcardSequence": 8,
       "points": 26,
@@ -678,7 +681,7 @@
     },
     {
       "team": "SEA",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 3,
       "wildcardSequence": 0,
       "points": 31,
@@ -686,15 +689,15 @@
     },
     {
       "team": "SJS",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 4,
       "wildcardSequence": 5,
       "points": 31,
-      "played": 34
+      "played": 35
     },
     {
       "team": "STL",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 4,
       "wildcardSequence": 1,
       "points": 37,
@@ -702,7 +705,7 @@
     },
     {
       "team": "TBL",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 3,
       "wildcardSequence": 0,
       "points": 37,
@@ -710,15 +713,15 @@
     },
     {
       "team": "TOR",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 7,
       "wildcardSequence": 7,
       "points": 27,
-      "played": 31
+      "played": 32
     },
     {
       "team": "UTA",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 6,
       "wildcardSequence": 3,
       "points": 35,
@@ -726,7 +729,7 @@
     },
     {
       "team": "VAN",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 8,
       "wildcardSequence": 10,
       "points": 14,
@@ -734,7 +737,7 @@
     },
     {
       "team": "VGK",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 2,
       "wildcardSequence": 0,
       "points": 44,
@@ -742,7 +745,7 @@
     },
     {
       "team": "WPG",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 7,
       "wildcardSequence": 4,
       "points": 35,
@@ -750,7 +753,7 @@
     },
     {
       "team": "WSH",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "divisionSequence": 5,
       "wildcardSequence": 5,
       "points": 30,
@@ -18766,6 +18769,267 @@
           "played": 28
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "standings": [
+        {
+          "team": "ANA",
+          "date": "2026-12-09",
+          "divisionSequence": 5,
+          "wildcardSequence": 6,
+          "points": 30,
+          "played": 32
+        },
+        {
+          "team": "BOS",
+          "date": "2026-12-09",
+          "divisionSequence": 4,
+          "wildcardSequence": 1,
+          "points": 35,
+          "played": 29
+        },
+        {
+          "team": "BUF",
+          "date": "2026-12-09",
+          "divisionSequence": 6,
+          "wildcardSequence": 4,
+          "points": 31,
+          "played": 30
+        },
+        {
+          "team": "CAR",
+          "date": "2026-12-09",
+          "divisionSequence": 1,
+          "wildcardSequence": 0,
+          "points": 49,
+          "played": 30
+        },
+        {
+          "team": "CBJ",
+          "date": "2026-12-09",
+          "divisionSequence": 6,
+          "wildcardSequence": 6,
+          "points": 27,
+          "played": 28
+        },
+        {
+          "team": "CGY",
+          "date": "2026-12-09",
+          "divisionSequence": 7,
+          "wildcardSequence": 8,
+          "points": 28,
+          "played": 32
+        },
+        {
+          "team": "CHI",
+          "date": "2026-12-09",
+          "divisionSequence": 8,
+          "wildcardSequence": 9,
+          "points": 26,
+          "played": 32
+        },
+        {
+          "team": "COL",
+          "date": "2026-12-09",
+          "divisionSequence": 2,
+          "wildcardSequence": 0,
+          "points": 43,
+          "played": 31
+        },
+        {
+          "team": "DAL",
+          "date": "2026-12-09",
+          "divisionSequence": 3,
+          "wildcardSequence": 0,
+          "points": 40,
+          "played": 30
+        },
+        {
+          "team": "DET",
+          "date": "2026-12-09",
+          "divisionSequence": 8,
+          "wildcardSequence": 10,
+          "points": 23,
+          "played": 30
+        },
+        {
+          "team": "EDM",
+          "date": "2026-12-09",
+          "divisionSequence": 1,
+          "wildcardSequence": 0,
+          "points": 48,
+          "played": 33
+        },
+        {
+          "team": "FLA",
+          "date": "2026-12-09",
+          "divisionSequence": 2,
+          "wildcardSequence": 0,
+          "points": 39,
+          "played": 31
+        },
+        {
+          "team": "LAK",
+          "date": "2026-12-09",
+          "divisionSequence": 6,
+          "wildcardSequence": 7,
+          "points": 28,
+          "played": 28
+        },
+        {
+          "team": "MIN",
+          "date": "2026-12-09",
+          "divisionSequence": 1,
+          "wildcardSequence": 0,
+          "points": 48,
+          "played": 33
+        },
+        {
+          "team": "MTL",
+          "date": "2026-12-09",
+          "divisionSequence": 5,
+          "wildcardSequence": 2,
+          "points": 35,
+          "played": 32
+        },
+        {
+          "team": "NJD",
+          "date": "2026-12-09",
+          "divisionSequence": 2,
+          "wildcardSequence": 0,
+          "points": 48,
+          "played": 32
+        },
+        {
+          "team": "NSH",
+          "date": "2026-12-09",
+          "divisionSequence": 5,
+          "wildcardSequence": 2,
+          "points": 37,
+          "played": 31
+        },
+        {
+          "team": "NYI",
+          "date": "2026-12-09",
+          "divisionSequence": 3,
+          "wildcardSequence": 0,
+          "points": 34,
+          "played": 30
+        },
+        {
+          "team": "NYR",
+          "date": "2026-12-09",
+          "divisionSequence": 4,
+          "wildcardSequence": 3,
+          "points": 32,
+          "played": 31
+        },
+        {
+          "team": "OTT",
+          "date": "2026-12-09",
+          "divisionSequence": 1,
+          "wildcardSequence": 0,
+          "points": 45,
+          "played": 33
+        },
+        {
+          "team": "PHI",
+          "date": "2026-12-09",
+          "divisionSequence": 8,
+          "wildcardSequence": 9,
+          "points": 26,
+          "played": 33
+        },
+        {
+          "team": "PIT",
+          "date": "2026-12-09",
+          "divisionSequence": 7,
+          "wildcardSequence": 8,
+          "points": 26,
+          "played": 31
+        },
+        {
+          "team": "SEA",
+          "date": "2026-12-09",
+          "divisionSequence": 3,
+          "wildcardSequence": 0,
+          "points": 31,
+          "played": 29
+        },
+        {
+          "team": "SJS",
+          "date": "2026-12-09",
+          "divisionSequence": 4,
+          "wildcardSequence": 5,
+          "points": 31,
+          "played": 35
+        },
+        {
+          "team": "STL",
+          "date": "2026-12-09",
+          "divisionSequence": 4,
+          "wildcardSequence": 1,
+          "points": 37,
+          "played": 31
+        },
+        {
+          "team": "TBL",
+          "date": "2026-12-09",
+          "divisionSequence": 3,
+          "wildcardSequence": 0,
+          "points": 37,
+          "played": 29
+        },
+        {
+          "team": "TOR",
+          "date": "2026-12-09",
+          "divisionSequence": 7,
+          "wildcardSequence": 7,
+          "points": 27,
+          "played": 32
+        },
+        {
+          "team": "UTA",
+          "date": "2026-12-09",
+          "divisionSequence": 6,
+          "wildcardSequence": 3,
+          "points": 35,
+          "played": 32
+        },
+        {
+          "team": "VAN",
+          "date": "2026-12-09",
+          "divisionSequence": 8,
+          "wildcardSequence": 10,
+          "points": 14,
+          "played": 33
+        },
+        {
+          "team": "VGK",
+          "date": "2026-12-09",
+          "divisionSequence": 2,
+          "wildcardSequence": 0,
+          "points": 44,
+          "played": 32
+        },
+        {
+          "team": "WPG",
+          "date": "2026-12-09",
+          "divisionSequence": 7,
+          "wildcardSequence": 4,
+          "points": 35,
+          "played": 33
+        },
+        {
+          "team": "WSH",
+          "date": "2026-12-09",
+          "divisionSequence": 5,
+          "wildcardSequence": 5,
+          "points": 30,
+          "played": 28
+        }
+      ]
     }
   ],
   "clubs": [
@@ -18964,7 +19228,7 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 21,
+          "rank": 20,
           "value": 21.25
         },
         {
@@ -19002,12 +19266,12 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 10,
+          "rank": 12,
           "value": 23.5294
         },
         {
           "label": "PENALTY KILL",
-          "rank": 9,
+          "rank": 8,
           "value": 81.1882
         }
       ],
@@ -19078,13 +19342,13 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 12,
-          "value": 22.9729
+          "rank": 11,
+          "value": 23.6842
         },
         {
           "label": "PENALTY KILL",
           "rank": 2,
-          "value": 87.36850000000001
+          "value": 87.7552
         }
       ],
       "leaders": [
@@ -19092,22 +19356,22 @@
           "label": "POINTS",
           "name": "M. Rantanen",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8478420.png",
-          "detail": "15 goals, 22 assists",
-          "value": "37"
+          "detail": "15 goals, 23 assists",
+          "value": "38"
         },
         {
           "label": "SHOTS ON GOAL",
           "name": "J. Robertson",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480027.png",
-          "detail": "15 goals, 15.5% shooting",
-          "value": "97"
+          "detail": "16 goals, 16.2% shooting",
+          "value": "99"
         },
         {
           "label": "SAVE PERCENTAGE",
           "name": "J. Oettinger",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8479979.png",
-          "detail": "23 games, 2.10 GAA",
-          "value": ".908"
+          "detail": "24 games, 2.01 GAA",
+          "value": ".913"
         }
       ]
     },
@@ -19116,13 +19380,13 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 20,
-          "value": 21.3333
+          "rank": 22,
+          "value": 20.7792
         },
         {
           "label": "PENALTY KILL",
-          "rank": 27,
-          "value": 72.3685
+          "rank": 28,
+          "value": 71.4286
         }
       ],
       "leaders": [
@@ -19137,15 +19401,15 @@
           "label": "SHOTS ON GOAL",
           "name": "A. DeBrincat",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/DET/8479337.png",
-          "detail": "9 goals, 9.2% shooting",
-          "value": "98"
+          "detail": "9 goals, 8.9% shooting",
+          "value": "101"
         },
         {
           "label": "SAVE PERCENTAGE",
           "name": "D. Tarasov",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/DET/8480193.png",
-          "detail": "13 games, 2.07 GAA",
-          "value": ".921"
+          "detail": "14 games, 2.40 GAA",
+          "value": ".909"
         }
       ]
     },
@@ -19192,7 +19456,7 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 17,
+          "rank": 18,
           "value": 22.2222
         },
         {
@@ -19230,13 +19494,13 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 14,
-          "value": 22.619
+          "rank": 10,
+          "value": 23.863599999999998
         },
         {
           "label": "PENALTY KILL",
           "rank": 28,
-          "value": 71.7648
+          "value": 71.4286
         }
       ],
       "leaders": [
@@ -19244,15 +19508,15 @@
           "label": "POINTS",
           "name": "A. Panarin",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
-          "detail": "11 goals, 17 assists",
-          "value": "28"
+          "detail": "12 goals, 18 assists",
+          "value": "30"
         },
         {
           "label": "SHOTS ON GOAL",
           "name": "A. Laferriere",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png",
-          "detail": "7 goals, 8.0% shooting",
-          "value": "88"
+          "detail": "9 goals, 10.0% shooting",
+          "value": "90"
         },
         {
           "label": "SAVE PERCENTAGE",
@@ -19268,7 +19532,7 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 11,
+          "rank": 13,
           "value": 23.1481
         },
         {
@@ -19344,13 +19608,13 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 19,
-          "value": 21.6494
+          "rank": 16,
+          "value": 22.4489
         },
         {
           "label": "PENALTY KILL",
-          "rank": 29,
-          "value": 70.8334
+          "rank": 27,
+          "value": 71.6217
         }
       ],
       "leaders": [
@@ -19358,22 +19622,22 @@
           "label": "POINTS",
           "name": "J. Hughes",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8481559.png",
-          "detail": "15 goals, 29 assists",
-          "value": "44"
+          "detail": "15 goals, 31 assists",
+          "value": "46"
         },
         {
           "label": "SHOTS ON GOAL",
           "name": "J. Hughes",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8481559.png",
-          "detail": "15 goals, 12.7% shooting",
-          "value": "118"
+          "detail": "15 goals, 12.6% shooting",
+          "value": "119"
         },
         {
           "label": "SAVE PERCENTAGE",
           "name": "C. Hellebuyck",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8476945.png",
-          "detail": "15 games, 2.31 GAA",
-          "value": ".911"
+          "detail": "16 games, 2.22 GAA",
+          "value": ".914"
         }
       ]
     },
@@ -19458,7 +19722,7 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 13,
+          "rank": 14,
           "value": 22.7272
         },
         {
@@ -19649,12 +19913,12 @@
         {
           "label": "POWER PLAY",
           "rank": 18,
-          "value": 21.6666
+          "value": 22.2222
         },
         {
           "label": "PENALTY KILL",
           "rank": 30,
-          "value": 70.339
+          "value": 69.67219999999999
         }
       ],
       "leaders": [
@@ -19662,22 +19926,22 @@
           "label": "POINTS",
           "name": "M. Celebrini",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
-          "detail": "15 goals, 29 assists",
-          "value": "44"
+          "detail": "15 goals, 30 assists",
+          "value": "45"
         },
         {
           "label": "SHOTS ON GOAL",
           "name": "M. Celebrini",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
-          "detail": "15 goals, 12.1% shooting",
-          "value": "124"
+          "detail": "15 goals, 11.9% shooting",
+          "value": "126"
         },
         {
           "label": "SAVE PERCENTAGE",
           "name": "Y. Askarov",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8482137.png",
-          "detail": "23 games, 3.33 GAA",
-          "value": ".887"
+          "detail": "24 games, 3.45 GAA",
+          "value": ".883"
         }
       ]
     },
@@ -19686,7 +19950,7 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 22,
+          "rank": 21,
           "value": 20.9876
         },
         {
@@ -19762,13 +20026,13 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 4,
-          "value": 28.0487
+          "rank": 6,
+          "value": 27.058799999999998
         },
         {
           "label": "PENALTY KILL",
-          "rank": 8,
-          "value": 81.7205
+          "rank": 9,
+          "value": 81.0527
         }
       ],
       "leaders": [
@@ -19783,8 +20047,8 @@
           "label": "SHOTS ON GOAL",
           "name": "A. Matthews",
           "portrait": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8479318.png",
-          "detail": "15 goals, 16.0% shooting",
-          "value": "94"
+          "detail": "15 goals, 15.6% shooting",
+          "value": "96"
         },
         {
           "label": "SAVE PERCENTAGE",
@@ -19800,7 +20064,7 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 5,
+          "rank": 4,
           "value": 28.000000000000004
         },
         {
@@ -19914,7 +20178,7 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 16,
+          "rank": 17,
           "value": 22.3404
         },
         {
@@ -19952,7 +20216,7 @@
       "specialTeams": [
         {
           "label": "POWER PLAY",
-          "rank": 6,
+          "rank": 5,
           "value": 27.2727
         },
         {
