@@ -1,0 +1,19 @@
+.github/workflows/workspace-checks.yml
+  s_577fc69aeee270::t_193df7c3784c1b 52,54-55,57-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6c8a5e4d0e2e6ca9d546b1adea73475d031658a2",
+  "prompts": {},
+  "sessions": {
+    "s_577fc69aeee270": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e0e909de-fc95-4591-880f-18018e15c234",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
