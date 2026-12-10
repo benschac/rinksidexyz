@@ -11,7 +11,6 @@ import { fileURLToPath } from "node:url";
 
 import type { ExternalPluginEntry, OxlintConfig } from "oxlint";
 import core from "ultracite/oxlint/core";
-import next from "ultracite/oxlint/next";
 import react from "ultracite/oxlint/react";
 
 import { off, webOff } from "./ultracite.ts";
@@ -60,5 +59,5 @@ export const ultracite = { env: core.env, ignorePatterns: core.ignorePatterns };
 /** Ultracite's core preset, then the rules turned off in lint/ultracite.ts, then the house rules, which win. */
 export const node: OxlintConfig[] = [core, off, ...house];
 
-/** `node` with Ultracite's React and Next.js presets, for apps/web. */
-export const web: OxlintConfig[] = [core, react, next, off, webOff, ...house];
+/** `node` with Ultracite's React preset, for apps/web. */
+export const web: OxlintConfig[] = [core, react, off, webOff, ...house];

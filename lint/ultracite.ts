@@ -75,7 +75,7 @@ const style = {
   "func-style": "off",
   // NHL game, season and player IDs are codes: `20262027` is the 2026-27 season, not 20_262_027.
   "unicorn/numeric-separators-style": "off",
-  // React component files are PascalCase (`TeamPoster.tsx`); Next.js segments are `[[...entry]]`.
+  // React component files are PascalCase (`TeamPoster.tsx`); One route files are `[team].tsx` and `+not-found.tsx`.
   "unicorn/filename-case": "off",
   // Named imports from Node modules (`import { join } from "node:path"`).
   "unicorn/import-style": "off",

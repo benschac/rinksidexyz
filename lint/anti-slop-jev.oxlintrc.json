@@ -6,7 +6,7 @@
   },
   "ignorePatterns": [
     "**/dist/**",
-    "**/.next/**",
+    "**/.one/**",
     "**/.content-collections/**",
     "**/public/**",
     "**/*.d.ts"
