@@ -1,4 +1,4 @@
-import NextLink from "next/link";
+import { Link } from "one";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Anchor, Text, View } from "tamagui";
 
@@ -44,7 +44,7 @@ export default function App({
       {showGraphLab ? (
         <View w="100%" maxW="poster" p="4" gap="2" display="flex print:none">
           <Anchor
-            render={<NextLink href="/viz-lab" />}
+            render={<Link href="/viz-lab" />}
             href="/viz-lab"
             fontFamily="body"
             fontSize="label"

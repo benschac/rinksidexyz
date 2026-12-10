@@ -19,8 +19,11 @@ dist-ssr
 .turbo/
 # Generated lint cases are outside application source and never ship.
 **/.lint-fixtures-*/
-.next/
-next-env.d.ts
+# One's build output and generated types; the social cards are rendered at build time.
+.one/
+apps/web/public/og/
+apps/web/generated/
+apps/web/app/routes.d.ts
 .vercel/
 *.local
 

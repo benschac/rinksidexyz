@@ -1,38 +1,37 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
+import { NodeServices } from "@effect/platform-node";
 import { teams } from "@nhl-reddit-stats/season";
+import { Array, Effect, Order } from "effect";
 
-import { GET, generateStaticParams } from "../app/og/[image]/route.ts";
 import { socialImageSize } from "../social/card.ts";
+import { teamCards } from "../social/og-image.ts";
 
-test("the image route is generated once per team and serves a PNG of the social image size", async () => {
-  const params = generateStaticParams();
-  assert.equal(params.length, 32);
-  assert.deepEqual(
-    params.map(({ image }) => image).sort(),
-    teams.map(({ abbrev }) => `${abbrev}.png`).sort()
+const webRoot = new URL("..", import.meta.url).pathname;
+
+test("one social card per team, each a PNG of the social image size", async () => {
+  const cards = await Effect.runPromise(
+    teamCards(webRoot).pipe(Effect.provide(NodeServices.layer))
   );
-  for (const { image } of params) {
-    const response = await GET(
-      new Request(`https://hockey.example/og/${image}`),
-      { params: Promise.resolve({ image }) }
-    );
-    assert.equal(response.status, 200);
-    assert.equal(response.headers.get("content-type"), "image/png");
-    const png = Buffer.from(await response.arrayBuffer());
+  assert.equal(cards.length, 32);
+  assert.deepEqual(
+    Array.sort(
+      cards.map(({ file }) => file),
+      Order.String
+    ),
+    Array.sort(
+      teams.map(({ abbrev }) => `${abbrev}.png`),
+      Order.String
+    )
+  );
+  for (const { file, png } of cards) {
+    const bytes = Buffer.from(png);
     assert.deepEqual(
-      [...png.subarray(0, 8)],
+      [...bytes.subarray(0, 8)],
       [137, 80, 78, 71, 13, 10, 26, 10]
     );
-    assert.equal(png.readUInt32BE(16), socialImageSize.width, image);
-    assert.equal(png.readUInt32BE(20), socialImageSize.height, image);
+    assert.equal(bytes.readUInt32BE(16), socialImageSize.width, file);
+    assert.equal(bytes.readUInt32BE(20), socialImageSize.height, file);
   }
-});
-
-test("an unknown team has no image", async () => {
-  const response = await GET(new Request("https://hockey.example/og/XXX.png"), {
-    params: Promise.resolve({ image: "XXX.png" }),
-  });
-  assert.equal(response.status, 404);
 });

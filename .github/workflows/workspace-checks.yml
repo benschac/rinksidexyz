@@ -46,6 +46,9 @@ jobs:
       - name: Check web types and team behavior
         if: steps.changes.outputs.web == 'true'
         run: bun run --cwd apps/web typecheck && bun run --cwd apps/web test:teams
+      - name: Install the One CLI
+        if: steps.changes.outputs.web == 'true'
+        run: bun run --cwd apps/web one:install
       - name: Build the web app
         if: steps.changes.outputs.web == 'true'
         run: bun run --cwd apps/web build

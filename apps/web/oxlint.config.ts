@@ -107,8 +107,8 @@ export default defineConfig({
       },
     },
     {
-      // Next bundles these with Turbopack (and webpack), which leave `import.meta.dirname` and
-      // `import.meta.filename` undefined; `import.meta.url` works.
+      // One bundles these for the browser, where `import.meta.dirname` and `import.meta.filename`
+      // are undefined; `import.meta.url` works.
       files: ["app/**", "src/**"],
       rules: {
         "unicorn/prefer-import-meta-properties": "off",
@@ -117,7 +117,7 @@ export default defineConfig({
     {
       files: [
         "tamagui.build.ts",
-        "next.config.js",
+        "one.config.ts",
         "scripts/check-vercel-output.mjs",
       ],
       rules: {

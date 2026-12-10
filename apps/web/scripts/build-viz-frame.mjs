@@ -9,14 +9,14 @@ import { logError, logInfo } from "../../../lib/logger.mjs";
 
 // The sandboxed visualization frame (plan D17) is its own bundle: it shares no code with the Next app.
 // main.ts (the frame's entry, which boots frame.ts) is bundled with G2, G6, D3, and Three.js into ONE script, written inline into
-// public/viz-frame/viz-frame.html. No .js file is emitted, so the frame's policy needs no 'self' for scripts:
+// generated/viz-frame.html, which app/viz-frame/[file]+api.ts serves with the frame policy header. No .js file is emitted, so the frame's policy needs no 'self' for scripts:
 // a meta policy allows only this script's SHA-256 and blob: modules, which stops posted view code from
 // requesting any path on the app's origin (the frame cannot call our API). The response header's own
 // policy still applies; a document under two policies must satisfy both.
 // Bun.build is not used: its output for @antv/g2 5.4.8 fails at run time (ReferenceError: exports_src is not
 // defined), with or without minify. Rolldown bundles the same entry correctly and takes no config file.
 const here = (path) => fileURLToPath(new URL(path, import.meta.url));
-const outdir = here("../public/viz-frame");
+const outdir = here("../generated");
 
 rmSync(outdir, { recursive: true, force: true });
 mkdirSync(outdir, { recursive: true });

@@ -1,32 +1,9 @@
-"use client";
-
 import "../fonts";
-import type { LabEntry } from "@nhl-reddit-stats/viz";
-import NextLink from "next/link";
-import type { ReactNode } from "react";
+import { Link } from "one";
 import { Anchor, Text, View } from "tamagui";
 
 import { AppTheme, ThemeControls } from "../ThemePreference";
-
-type WebpackContext = {
-  keys: () => string[];
-  (key: string): { default: LabEntry<ReactNode> };
-};
-type WebpackRequire = {
-  context: (
-    directory: string,
-    recursive: boolean,
-    filter: RegExp
-  ) => WebpackContext;
-};
-
-// Webpack bundles every file in the folder, so adding an entry file is enough.
-declare const require: WebpackRequire;
-const entries = require.context("../viz/lab/entries", false, /\.tsx$/);
-const found = entries.keys().map((key) => ({
-  name: key.replace(/^\.\//, "").replace(/\.tsx$/, ""),
-  entry: entries(key).default,
-}));
+import { labEntries as found } from "../viz/lab/entries";
 
 const demos = [
   {
@@ -74,7 +51,7 @@ function Lab({ name }: { name: string | undefined }) {
       <ThemeControls />
       <View gap="3">
         <Anchor
-          render={<NextLink href="/" />}
+          render={<Link href="/" />}
           href="/"
           fontFamily="body"
           color="color"
@@ -118,7 +95,7 @@ function Lab({ name }: { name: string | undefined }) {
             borderColor={name === demo.name ? "gold" : "rule"}
           >
             <Anchor
-              render={<NextLink href={`/viz-lab/${demo.name}`} />}
+              render={<Link href={`/viz-lab/${demo.name}`} />}
               href={`/viz-lab/${demo.name}`}
               aria-current={name === demo.name ? "page" : undefined}
               fontFamily="body"
@@ -160,9 +137,7 @@ function Lab({ name }: { name: string | undefined }) {
               <Anchor
                 key={item.name}
                 render={
-                  <NextLink
-                    href={`/viz-lab/${encodeURIComponent(item.name)}`}
-                  />
+                  <Link href={`/viz-lab/${encodeURIComponent(item.name)}`} />
                 }
                 href={`/viz-lab/${encodeURIComponent(item.name)}`}
                 aria-current={name === item.name ? "page" : undefined}
@@ -178,7 +153,7 @@ function Lab({ name }: { name: string | undefined }) {
   );
 }
 
-// The page loads this island in the browser only: the theme code reads localStorage and matchMedia,
+// The routes load this island in the browser only (src/use-hydrated.ts): the theme code reads localStorage and matchMedia,
 // and fonts.ts builds FontFace objects at import.
 export default function VizLabIsland({ entry }: { entry: string | undefined }) {
   return (
