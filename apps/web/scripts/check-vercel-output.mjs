@@ -350,11 +350,12 @@ try {
       404,
       `GET /viz-lab expected 404 in production, found ${lab.status}`
     );
-    const frame = await get("/viz-frame/viz-frame.html");
+    // vercel.json's cleanUrls redirects /viz-frame/viz-frame.html here, so this is the URL the page loads.
+    const frame = await get("/viz-frame/viz-frame");
     assert.equal(
       frame.status,
       200,
-      `GET /viz-frame/viz-frame.html expected 200, found ${frame.status}`
+      `GET /viz-frame/viz-frame expected 200, found ${frame.status}`
     );
     assert.match(
       frame.headers["content-security-policy"] ?? "",

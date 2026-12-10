@@ -16,7 +16,7 @@ import { useVizTheme } from "../viz/theme.ts";
 // iframe: every message from it is checked against its window and decoded, and `Rendered` and `Failed` only
 // drive what this island shows, because a view can forge them.
 
-const FRAME_URL = "/viz-frame/viz-frame.html";
+const FRAME_URL = "/viz-frame/viz-frame";
 const LIMIT_MS = 10_000;
 const MAX_TIMEOUTS = 3;
 
