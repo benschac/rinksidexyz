@@ -1,0 +1,25 @@
+apps/web/scripts/check-vercel-output.mjs
+  s_577fc69aeee270::t_f0fc382981a9e3 353-354
+  s_577fc69aeee270::t_eaa4fa2d6b8b14 358
+apps/web/src/islands/VizFrameIsland.tsx
+  s_577fc69aeee270::t_410c8b69b9edbe 19
+apps/web/app/viz-frame/[file]+api.ts
+  s_577fc69aeee270::t_898c7b1a61f517 10
+  s_577fc69aeee270::t_9e9892c7775258 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c6c41aafb456deff6793b736390589be14f4b8ec",
+  "prompts": {},
+  "sessions": {
+    "s_577fc69aeee270": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e0e909de-fc95-4591-880f-18018e15c234",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
